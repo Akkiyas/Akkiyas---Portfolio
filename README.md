@@ -16,7 +16,7 @@
 
 ## 🌐 Live Portfolio
 
-**Visit my portfolio:** [Open My Live Portfolio]("https://akkiyas-portfolio.netlify.app/")
+**Visit my portfolio:**  <a href="https://akkiyas-portfolio.netlify.app">
 
 > Before publishing this README, replace `"https://akkiyas-portfolio.netlify.app/"` in both places above with your actual Netlify, Vercel, or GitHub Pages URL.
 
