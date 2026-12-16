@@ -1,195 +1,132 @@
-# 🚀 Mohammed Akkiyas | Personal Portfolio
+# Mohammed Akkiyas — Personal Portfolio
 
-\<p align="center">
-&#x20; \<img src="profile.webp" width="150" alt="Mohammed Akkiyas">
-\</p>
+<p align="center">
+  <strong>BICT Undergraduate | Aspiring Cloud & DevOps Engineer</strong>
+</p>
 
-\<h3 align="center">
-&#x20; BICT Undergraduate | Aspiring Cloud & DevOps Engineer
-\</h3>
+<p align="center">
+  <!-- Replace the placeholder below with your deployed portfolio URL -->
+  <a href="YOUR_LIVE_PORTFOLIO_URL">
+    <img src="https://img.shields.io/badge/Live%20Portfolio-Visit-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Live Portfolio">
+  </a>
+  <a href="https://www.linkedin.com/in/mohamed-akkiyas-20aa97365">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+</p>
 
-\<p align="center">
-&#x20; A modern, futuristic and responsive personal portfolio showcasing my skills, projects, education and journey into Cloud Computing and DevOps.
-\</p>
+## 🌐 Live Portfolio
 
----
+**Visit my portfolio:** [Open Live Portfolio](YOUR_LIVE_PORTFOLIO_URL)
 
-## 🌐 About Me
-
-Hello! I'm **Mohammed Akkiyas**, a Bachelor of Information and Communication Technology (BICT) undergraduate at the **University of Vavuniya, Sri Lanka**.
-
-I'm passionate about technology, software development, cloud computing, automation and modern digital solutions.
-
-Currently, I'm learning DevOps and continuously developing my technical knowledge to become a professional DevOps Engineer.
-
-- 🎓 Degree: Bachelor of Information and Communication Technology (BICT)
-- 🏫 University: University of Vavuniya
-- 💻 Career Interest: Cloud Computing & DevOps Engineering
-- 🌱 Currently Learning: Linux, Git, Docker and Cloud Technologies
-- 📍 Location: Valaichenai, Sri Lanka
+> Before publishing this README, replace `YOUR_LIVE_PORTFOLIO_URL` in both places above with your actual Netlify, Vercel, or GitHub Pages URL.
 
 ---
+
+## 👨‍💻 About Me
+
+I am **Mohammed Uwais Mohammed Akkiyas**, a Bachelor of Information and Communication Technology (BICT) undergraduate at the **University of Vavuniya, Sri Lanka**.
+
+I am interested in software development, cloud computing, automation, and modern technologies. I am currently learning DevOps and continuously developing my technical knowledge.
+
+- 🎓 **Degree:** Bachelor of Information and Communication Technology (BICT)
+- 🏫 **University:** University of Vavuniya
+- 📍 **Location:** Valaichenai, Sri Lanka
+- 🎯 **Career Goal:** Aspiring DevOps Engineer
+- 📧 **Email:** akkiyasakkiyas3@gmail.com
+- 💼 **LinkedIn:** [Mohammed Akkiyas](https://www.linkedin.com/in/mohamed-akkiyas-20aa97365)
 
 ## ✨ Portfolio Features
 
-- 🎨 Modern Futuristic Neon Blue Design
-- 📱 Fully Responsive Layout
-- ⚡ Smooth Scrolling and Page Transitions
-- 🌌 Animated Background Particles
-- ⌨️ Typing Text Animation
-- 💎 Glassmorphism UI Design
-- 🖱️ Interactive Hover Effects
-- 🔥 3D Card Tilt Effects
-- 📊 Scroll Progress Indicator
-- 📂 Interactive Project Showcase
-- 🧭 DevOps Learning Roadmap
-- 📩 Contact Form
-- 📄 Downloadable CV
-- 🌙 Dark Theme Interface
-- ♿ Accessibility and Reduced Motion Support
-
----
+- Modern, responsive design for desktop, tablet, and mobile
+- Futuristic black and neon-blue visual theme
+- Animated introduction and typing text
+- About Me and academic background sections
+- Technical skills and technology icons
+- Featured projects with descriptions and key features
+- Interactive DevOps learning roadmap
+- Certifications section
+- Contact form with email fallback
+- Smooth scrolling, scroll progress indicator, and back-to-top button
+- Interactive hover effects, card glow, and subtle 3D tilt
+- Accessibility support, including reduced-motion preferences
 
 ## 🛠️ Technologies Used
 
-### Frontend Development
-
-- HTML5
-- CSS3
-- JavaScript
-
-### Programming Languages
-
-- C
-- C#
-- Java
-- Python
-- PHP
-
-### Database
-
-- MySQL
-- SQL Server
-
-### Tools & Technologies
-
-- Git
-- GitHub
-- Visual Studio
-- Google Maps API
-
-### DevOps Learning Interests
-
-- Linux
-- Git & GitHub
-- Docker
-- CI/CD Pipelines
-- AWS Cloud Computing
-- Kubernetes
-- Automation
-
----
+| Category | Technologies |
+|---|---|
+| Structure | HTML5 |
+| Styling | CSS3 |
+| Interactivity | JavaScript |
+| Fonts | Google Fonts — Space Grotesk, JetBrains Mono |
+| Icons | Devicon, Font Awesome, inline SVG |
+| Contact Form | Formspree integration / email fallback |
 
 ## 💼 Featured Projects
 
 ### 1. Online Food Ordering System
 
-An online food ordering platform that allows customers to browse restaurant menus, select food items, place orders and track order status.
+An online food ordering platform that allows customers to browse restaurant menus, select food items, place orders, and track order status.
 
-**Key Features:**
-
-- User Registration and Login
-- Restaurant and Food Menu Management
-- Shopping Cart
-- Online Order Placement
-- Order Status Tracking
-- Admin Dashboard
-- Payment Management
+**Key features**
+- User registration and login
+- Restaurant and food menu management
+- Shopping cart and online order placement
+- Order status tracking
+- Admin dashboard and payment management
 
 **Technologies:** HTML, CSS, JavaScript, PHP, MySQL
 
 ### 2. Smart Bus Tracking System
 
-A smart transportation application designed to help passengers access bus routes, track bus locations and check estimated arrival times.
+A bus tracking application that helps passengers view routes, track bus locations, check estimated arrival times, and receive travel notifications.
 
-**Key Features:**
-
-- Live Bus Location Tracking
-- GPS Integration
-- Bus Route Information
-- Estimated Arrival Time
-- Passenger Notifications
-- Admin Dashboard
-- Bus and Driver Management
+**Key features**
+- Live bus location tracking and GPS integration
+- Bus route information
+- Estimated arrival time
+- Passenger notifications
+- Admin dashboard
+- Bus and driver management
 
 **Technologies:** HTML, CSS, JavaScript, PHP, MySQL, Google Maps API
 
 ### 3. Clinic Management System
 
-A Windows desktop application designed to simplify clinic operations and manage important clinic information using a SQL Server database.
+A Windows desktop application for managing clinic operations, including patient records, doctor appointments, medical records, and billing.
 
-**Key Features:**
-
-- Login and User Management
-- Patient Management
-- Doctor Management
-- Appointment Scheduling
-- Medical Records
-- Billing Management
-- Dashboard and Reports
+**Key features**
+- Login and user management
+- Patient and doctor management
+- Appointment scheduling
+- Medical records
+- Billing
+- Dashboard and reports
 
 **Technologies:** C#, .NET Windows Forms, SQL Server, Visual Studio
 
----
+## 📚 DevOps Learning Journey
 
-## 🎓 Education
+I am currently exploring the following areas as part of my DevOps learning journey:
 
-**Bachelor of Information and Communication Technology (BICT)**
+- Linux
+- Git and GitHub
+- Docker
+- CI/CD pipelines
+- AWS Cloud Computing
+- Kubernetes
+- Automation
+- Cloud Infrastructure
 
-University of Vavuniya, Sri Lanka
+These are learning interests and goals, not claims of professional or advanced-level experience.
 
-2025 – 2029
-
----
-
-## 📜 Certifications
+## 🏅 Certification
 
 - Python for Beginners
 
----
-
-## 🚀 DevOps Learning Journey
-
-I'm currently exploring the DevOps ecosystem and working towards developing knowledge in:
-
-| Technology           | Learning Focus                         |
-| -------------------- | -------------------------------------- |
-| Linux                | Command Line and System Administration |
-| Git & GitHub         | Version Control and Collaboration      |
-| Docker               | Containerization                       |
-| CI/CD                | Build and Deployment Automation        |
-| AWS                  | Cloud Computing                        |
-| Kubernetes           | Container Orchestration                |
-| Automation           | Scripting and Workflows                |
-| Cloud Infrastructure | Scalable Infrastructure                |
-
-*These represent my learning interests and goals, not claims of professional expertise.*
-
----
-
-## 📬 Connect With Me
-
-- **Email:** [akkiyasakkiyas3@gmail.com](mailto\:akkiyasakkiyas3@gmail.com)
-- **LinkedIn:** [Mohammed Akkiyas](https://www.linkedin.com/in/mohamed-akkiyas-20aa97365)
-- **Location:** Valaichenai, Sri Lanka
-
----
-
-## 📂 Project Structure
+## 📁 Project Structure
 
 ```text
-Personal-Portfolio/
-│
+portfolio/
 ├── index.html
 ├── style.css
 ├── script.js
@@ -198,62 +135,39 @@ Personal-Portfolio/
 └── README.md
 ```
 
----
+Keep the file names and paths consistent with the references in `index.html`. The current HTML refers to the profile image as `profile.PNG`; if your image is named `profile.webp`, either change the image reference in `index.html` to `profile.webp` or rename the image to `profile.PNG`.
 
-## ⚙️ Installation & Setup
+## 🚀 Run Locally
 
-Follow these steps to run the portfolio locally.
+1. Clone this repository:
 
-**1. Clone the repository**
+   ```bash
+   git clone https://github.com/YOUR_GITHUB_USERNAME/YOUR_REPOSITORY_NAME.git
+   ```
 
-```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
+2. Open the project folder.
 
-**2. Navigate to the project folder**
+3. Make sure `index.html`, `style.css`, `script.js`, the profile image, and the CV are in the expected locations.
 
-```bash
-cd YOUR-REPOSITORY
-```
+4. Open `index.html` in your browser. For the best development experience, use Visual Studio Code with the Live Server extension.
 
-**3. Open the project**
+## ⚙️ Before Publishing
 
-Open `index.html` in your browser.
+1. **Add your live website URL:** Replace `YOUR_LIVE_PORTFOLIO_URL` in this README with your deployed portfolio address.
+2. **Set your GitHub profile:** In `script.js`, replace `https://github.com/your-username` with your actual GitHub profile URL.
+3. **Add project repository links:** Add your repository URLs to the `repos` values in the `CONFIG` object in `script.js`.
+4. **Check your LinkedIn URL:** Make sure the LinkedIn URL in `script.js` matches your current profile.
+5. **Configure the contact form:** Replace `YOUR_FORM_ID` in the Formspree form action with your own Formspree form ID, or use the email fallback.
+6. **Check the profile image path:** Ensure the image filename in `index.html` matches the actual image file in the repository.
 
-Alternatively, use the Live Server extension in Visual Studio Code.
+## 📬 Contact
 
----
-
-## 🎨 Design Concept
-
-The portfolio follows a futuristic technology-inspired design.
-
-**Color Palette:**
-
-- Background: Deep Black
-- Primary: Electric Blue
-- Accent: Neon Cyan
-- Text: White
-- Secondary Text: Muted Blue
-
-The interface combines modern animations, interactive elements, glowing effects and responsive layouts to create an engaging user experience.
+- **Email:** [akkiyasakkiyas3@gmail.com](mailto:akkiyasakkiyas3@gmail.com)
+- **LinkedIn:** [Mohammed Akkiyas](https://www.linkedin.com/in/mohamed-akkiyas-20aa97365)
+- **Location:** Valaichenai, Sri Lanka
 
 ---
 
-## 📌 Future Improvements
-
-- Add more software development projects.
-- Integrate additional DevOps technologies.
-- Improve project documentation.
-- Add more certifications.
-- Expand cloud computing knowledge.
-
----
-
-## ⭐ Support
-
-If you like this portfolio, consider giving the repository a ⭐ on GitHub.
-
----
-
-\<p align="center">   \<b>Turning Ideas into Digital Reality.\</b>   \<br>   Designed & Developed by Mohammed Akkiyas   \<br>\<br>   © 2026 Mohammed Akkiyas. All Rights Reserved. \</p>
+<p align="center">
+  Designed and developed by <strong>Mohammed Uwais Mohammed Akkiyas</strong>
+</p>
