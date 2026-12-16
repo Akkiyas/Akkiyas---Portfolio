@@ -1,15 +1,12 @@
 :root{--black:#050505;--navy:#080F20;--blue:#0066FF;--neon:#00BFFF;--light:#60A5FA;--white:#fff;--muted:#a9b8d6;--glass:rgba(8,15,32,.72);--line:rgba(96,165,250,.22)}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
-body{font-family:'Space Grotesk',system-ui,sans-serif;background:#050505;color:var(--white);line-height:1.65;overflow-x:hidden;isolation:isolate}
-/* Consistent desktop-style navy-to-black background on every screen size */
-body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(115deg,#061a38 0%,#030b18 44%,#050505 78%,#050505 100%);background-repeat:no-repeat}
-
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--black);color:var(--white);line-height:1.65;overflow-x:hidden;background-image:linear-gradient(115deg,#061a38 0%,#030b18 44%,#050505 78%,#050505 100%);background-attachment:fixed}
 a{color:var(--neon)}
 :focus-visible{outline:2px solid var(--neon);outline-offset:3px;border-radius:6px}
 .skip{position:absolute;left:-999px;top:8px;background:var(--neon);color:#000;padding:8px 14px;z-index:200;border-radius:6px}
 .skip:focus{left:8px}
-#particles{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.22}
+#particles{position:fixed;inset:0;z-index:0;pointer-events:none}
 #loader{position:fixed;inset:0;z-index:300;background:var(--black);display:grid;place-content:center;justify-items:center;gap:16px;transition:opacity .6s,visibility .6s;font-family:'JetBrains Mono',monospace;color:var(--light)}
 #loader.done{opacity:0;visibility:hidden}
 .ring{width:56px;height:56px;border:3px solid var(--line);border-top-color:var(--neon);border-radius:50%;animation:spin 1s linear infinite;box-shadow:0 0 24px rgba(0,191,255,.4)}
@@ -94,3 +91,6 @@ input[aria-invalid=true],textarea[aria-invalid=true]{border-color:#ff6b81}
 form .btn{margin-top:18px}#formMsg{margin-top:12px;min-height:1.5em;color:var(--light)}
 .contact-info p{margin-bottom:18px}.contact-info a{word-break:break-all}
 footer{text-align:center;padding:48px 20px;border-top:1px solid var(--line);color:var(--muted);display:grid;gap:12px;background:rgba(5,5,5,.8)}
+footer strong{color:var(--white)}footer a{color:var(--neon)}
+a[aria-disabled=true]{opacity:.6;cursor:not-allowed;text-decoration:line-through}
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
