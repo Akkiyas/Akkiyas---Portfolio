@@ -6,7 +6,7 @@
 
 <p align="center">
   <!-- Replace the placeholder below with your deployed portfolio URL -->
-  <a href="https://akkiyas-portfolio.netlify.app/">
+  <a href="https://akkiyas-portfolio.netlify.app">
     <img src="https://img.shields.io/badge/Live%20Portfolio-Visit-00BFFF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Live Portfolio">
   </a>
   <a href="https://www.linkedin.com/in/mohamed-akkiyas-20aa97365">
