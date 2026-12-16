@@ -113,7 +113,7 @@ form.addEventListener('submit', async e => {
 $('#year').textContent = new Date().getFullYear();
 
 /* Particles (light, paused when tab hidden) */
-if (!REDUCED) { const cv = $('#particles'), cx = cv.getContext('2d'); let W, H, ps = [], raf;
+if (false) { const cv = $('#particles'), cx = cv.getContext('2d'); let W, H, ps = [], raf;
   const size = () => { W = cv.width = innerWidth; H = cv.height = innerHeight; ps = Array.from({ length: Math.min(55, Math.floor(W / 28)) }, () => ({ x: Math.random() * W, y: Math.random() * H, vx: (Math.random() - .5) * .3, vy: (Math.random() - .5) * .3 })); };
   const draw = () => { cx.clearRect(0, 0, W, H); ps.forEach((p, i) => { p.x = (p.x + p.vx + W) % W; p.y = (p.y + p.vy + H) % H; cx.fillStyle = 'rgba(0,191,255,.6)'; cx.fillRect(p.x, p.y, 1.8, 1.8);
     for (let j = i + 1; j < ps.length; j++) { const q = ps[j], d = Math.hypot(p.x - q.x, p.y - q.y); if (d < 120) { cx.strokeStyle = `rgba(0,102,255,${.18 * (1 - d / 120)})`; cx.beginPath(); cx.moveTo(p.x, p.y); cx.lineTo(q.x, q.y); cx.stroke(); } } }); raf = requestAnimationFrame(draw); };
